@@ -1,4 +1,4 @@
 %{
   "flame": {:hex, :flame, "0.5.3", "af9a16c902dac100b4f6b91e64c10ef95f9785ef7b638fcfcebabbec682990e6", [:mix], [{:castore, ">= 0.0.0", [hex: :castore, repo: "hexpm", optional: true]}, {:jason, ">= 0.0.0", [hex: :jason, repo: "hexpm", optional: true]}], "hexpm", "8b0b42026c1df2eeffdd8860b77af8437ab7aa72b5e648f8e92d8198f3b7fa1e"},
-  "flame_peer": {:git, "https://github.com/probably-not/flame-peer.git", "7a9cc4d1ea77c6df31c47854d6364d157fd9e056", []},
+  "flame_peer": {:hex, :flame_peer, "1.0.0", "6f56ab379f81492bec44a085b650031eced874347925404f5f74af53312c06a7", [:mix], [{:flame, "~> 0.5.0", [hex: :flame, repo: "hexpm", optional: false]}], "hexpm", "0bfca677f80427c1ea960bb9ecb2f0f9541f498276146b5b6ee0e6c9a83b05d5"},
 }

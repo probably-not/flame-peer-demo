@@ -26,7 +26,7 @@ defmodule FlamePeerDemo.MixProject do
   defp deps do
     [
       {:flame, "~> 0.5.0"},
-      {:flame_peer, github: "probably-not/flame-peer"}
+      {:flame_peer, "~> 1.0.0"}
     ]
   end
 
