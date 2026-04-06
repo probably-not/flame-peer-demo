@@ -18,7 +18,7 @@ defmodule FlamePeerDemo.MixProject do
   def application do
     [
       extra_applications: [:logger, :xmerl],
-      mod: {FlameEC2Demo.Application, []}
+      mod: {FlamePeerDemo.Application, []}
     ]
   end
 
