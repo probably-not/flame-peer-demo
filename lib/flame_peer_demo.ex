@@ -3,7 +3,7 @@ defmodule FlamePeerDemo do
 
   def run_example_task do
     FLAME.call(FlamePeerDemo.Pool, fn ->
-      node()
+      {node(), Application.started_applications()}
     end)
   end
 end
